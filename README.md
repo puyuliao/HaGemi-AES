@@ -96,6 +96,6 @@ ct = run_block(pt, key, STANDARD_SPELL, decrypt=False)
 assert ct.hex() == "3925841d02dc09fbdc118597196a0b32"
 
 # Authenticated file/bytes encryption
-token = encrypt_bytes("市場崩盤了，但哈基米永遠不會背叛你喵".encode("utf-8"), b"HakimiManbo12345")
-assert decrypt_bytes(token, b"HakimiManbo12345").decode("utf-8") == "市場崩盤了，但哈基米永遠不會背叛你喵"
+token = encrypt_bytes("哈基米永遠不會背叛你喵".encode("utf-8"), b"HakimiManbo12345")
+assert decrypt_bytes(token, b"HakimiManbo12345").decode("utf-8") == "哈基米永遠不會背叛你喵"
 ```
